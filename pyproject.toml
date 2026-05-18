@@ -1,0 +1,23 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "when2meet-cli"
+version = "0.1.0"
+description = "CLI for When2meet participant login and availability automation."
+readme = "README.md"
+requires-python = ">=3.9"
+authors = []
+license = { text = "MIT" }
+classifiers = [
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3 :: Only",
+  "Topic :: Utilities"
+]
+
+[project.scripts]
+when2meet-cli = "when2meet_cli:main"
+
+[tool.setuptools]
+py-modules = ["when2meet_cli"]
